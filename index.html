@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>ChaiTailwind POC</title>
+		<style>
+			body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                background-color: rgb(39, 38, 38);
+                color: white;
+			}
+		</style>
+	</head>
+	<body>
+		<!-- Example 1: Padding and Background Color -->
+		<div class="chai-11 chai-p-4 chai-bg-blue chai-text-white">
+			This box has padding (chai-p-4) and a blue background
+			(chai-bg-blue).
+		</div>
+
+		<!-- Example 2: Margin, Text Alignment, and Font Size -->
+		<h1 class="chai-mt-8 chai-text-center chai-text-xl">
+			ChaiTailwind - Making Your Own Utility Engine
+		</h1>
+
+		<!-- Example 3: Border and Radius -->
+		<div class="chai-border chai-border-gray chai-rounded chai-p-2">
+			This box has a border, rounded corners, and internal padding.
+		</div>
+
+		<!-- Example 4: Mixed Utilities -->
+		<button
+			class="chai-bg-green chai-text-white chai-p-2 chai-rounded chai-mt-4"
+		>
+			Click Me
+		</button>
+
+		<!-- Load our custom engine script at the end -->
+		<script src="script.js"></script>
+	</body>
+</html>
